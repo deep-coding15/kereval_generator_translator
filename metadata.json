@@ -1,0 +1,6 @@
+{
+  "name": "Spec2Robot Studio",
+  "description": "Interactive AI workbench that translates Gherkin BDD scenarios and OpenAPI 3.0 specifications into executable Robot Framework tests and diagnostic JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
